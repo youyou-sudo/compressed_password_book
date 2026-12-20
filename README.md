@@ -2,7 +2,8 @@
 一些 Galgame 网站资源常用密码合集
 
 ## 密码本
-- Galgame 常见密码本
+- [Galgame 常见密码本](https://raw.githubusercontent.com/youyou-sudo/compressed_password_book/refs/heads/main/galgame-Password.txt)
+  - RAW 链接：`https://raw.githubusercontent.com/youyou-sudo/compressed_password_book/refs/heads/main/galgame-Password.txt`
 
 ## 使用
 配合压缩包测试工具食用
